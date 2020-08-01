@@ -42,8 +42,7 @@ sysalias /hard1/davex/davex /hard1/davex.system
 Once you have Davex installed, you will probably want to use the "scan" command to tell Davex what directories to search when looking for programs to run.  You may also want to (1) edit the %aliases file and (2) use the config command to set miscellaneous options.
 
 
-RAM DISKS
----------
+# Ram Disks
 
 If your RAM disk is backed up by a battery, the instructions for hard disks apply to you.  Just install it once, and you're all set.
 
