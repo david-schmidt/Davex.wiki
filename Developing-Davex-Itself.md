@@ -38,12 +38,12 @@ assemble:
     [mkdir] Created dir: davex\obj\2\xtn
      [echo] Linking Davex...
 builddsk:
-     [copy] Copying 1 file to davex\dist\disks
+     [copy] Copying 1 file to davex\dist
      [echo] SOS 5.25 disk image complete.
-     [copy] Copying 1 file to davex\dist\disks
+     [copy] Copying 1 file to davex\dist
      [echo] Copying files to ProDOS 5.25 disk image...
      [echo] ProDOS 5.25 disk image complete.
-     [copy] Copying 1 file to davex\dist\disks
+     [copy] Copying 1 file to davex\dist
      [echo] Copying files to ProDOS 3.5 disk image...
      [echo] ProDOS 3.5 disk image complete.
 xtns:
@@ -57,20 +57,14 @@ xtn-builddsk:
      [echo] ProDOS 3.5 disk externals complete.
 xtn-all:
 doc:
-xtn-assemble:
-     [echo] Assembling Davex externals...
-     [echo] Linking externals...
-xtn-builddsk:
-     [echo] Copying external files to ProDOS 5.25 disk image...
-     [echo] ProDOS 5.25 disk externals complete.
-     [echo] Copying external files to ProDOS 3.5 disk image...
-     [echo] ProDOS 3.5 disk externals complete.
-xtn-all:
      [echo] Copying documentation files...
      [copy] Copying 89 files to davex\dist\doc
+package:
+     [echo] Creating distribution package...
+      [zip] Building zip: davex\build\Davex.zip
 all:
 BUILD SUCCESSFUL
-Total time: 20 seconds
+Total time: 10 seconds
 ```
 
 Once the build is successful, completed disk images and documentation should be in the `dist` directory.
